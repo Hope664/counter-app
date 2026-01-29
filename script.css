@@ -1,0 +1,51 @@
+body{
+    box-sizing: border-box;
+    width: 350px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color:white;
+    gap: 70px;
+    margin-left: 500px;
+    padding: 30px 20px;
+}
+section{
+border: none;
+border-radius:10px;
+background-color: rgb(216, 191, 159);
+gap:20px;
+padding-left: 50px;
+height: 300px;
+justify-content: center;
+}
+button{
+    border:none;
+    border-radius: 10px;
+    height:40px;
+    width:150px;
+    margin-top: 20px;
+}
+button:hover{
+    transform: translateX(-6px);
+}
+#count{
+    background-color:rgb(222, 58, 58);
+}
+#save-btn{
+    background-color: green;
+}
+#number{
+    padding-left: 70px;
+    font-weight: bold;
+    font-size: larger;
+}
+p{
+    font-size: larger;
+    padding-left: 10px;
+    font-weight: bold;
+}
+h1{
+    font-size: xx-large;
+    font-weight: bolder;
+}
